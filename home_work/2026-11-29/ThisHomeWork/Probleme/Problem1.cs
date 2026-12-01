@@ -8,6 +8,7 @@ namespace ThisHomeWork.Probleme
     {
         public static void Run()
         {
+            Console.WriteLine("Introduceti un numar: ");
             int n = int.Parse(Console.ReadLine());
 
             if (n > 0)

@@ -8,7 +8,7 @@ namespace ThisHomeWork.Probleme
     { 
         public static void Run()
         {
-
+            Console.WriteLine("Introduceti o litera: ");
             char n = char.Parse(Console.ReadLine());
 
             if (char.IsUpper(n))
